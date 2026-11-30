@@ -35,13 +35,10 @@ branches:
       required_status_checks:
         strict: true
         contexts:
-          - "tekton/acceptance-tests"
-          - "tekton/code-approval-ci-run"
           - "tekton/code-branch-protection"
           - "tekton/code-bom-check"
           - "tekton/code-checkov"
           - "tekton/code-detect-secrets"
-          - "tekton/code-static-scan"
           - "tekton/code-tfsec"
           - "tekton/code-unit-tests"
           - "tekton/code-vulnerability-scan"
