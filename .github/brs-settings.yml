@@ -23,6 +23,8 @@ teams:
     permission: admin
   - name: github-brs-mergers
     permission: push
+  - name: github-brs-reader
+    permission: pull
 
 branches:
   - name: main
